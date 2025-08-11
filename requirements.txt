@@ -105,7 +105,7 @@ docutils==0.21.2
     #   sphinxcontrib-bibtex
 dynesty==2.1.5
     # via -r requirements.in
-easydiffraction==0.5.2
+easydiffraction @ git+https://github.com/easyscience/diffraction-lib@patch
     # via -r requirements.in
 easyscience==1.3.0
     # via -r requirements.in
